@@ -3,12 +3,10 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     font-family: "Roboto", Arial, sans-serif;
     background-color: #f9f9f9;
 }
-
 .header {
     background-color: white;
     padding: 0 16px;
@@ -18,7 +16,6 @@ body {
     justify-content: space-between;
     border-bottom: 1px solid #e5e5e5;
 }
-
 .header-left,
 .header-center,
 .header-right {
@@ -26,17 +23,25 @@ body {
     align-items: center;
     gap: 16px;
 }
-
 .header-center {
     flex: 1;
     max-width: 600px;
     margin: 0 40px;
+    gap: 0;
 }
-
 .search-input {
     flex: 1;
+    height: 40px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 40px 0 0 40px;
+    padding: 0 16px;
+    font-size: 16px;
+    outline: none;
 }
-
+.search-input:focus {
+    border-color: #065fd4;
+}
 button {
     width: 40px;
     height: 40px;
@@ -73,4 +78,16 @@ button:hover {
     height: 32px;
     border-radius: 50%;
     display: block;
+}
+.search-btn {
+    width: 64px;
+    height: 40px;
+    border-radius: 0 40px 40px 0;
+    border: 1px solid #ccc;
+    border-left: none;
+    background-color: #f8f8f8;
+    cursor: pointer;
+}
+.search-btn:hover {
+    background-color: #f0f0f0;
 }
